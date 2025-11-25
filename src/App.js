@@ -9,7 +9,7 @@ function App() {
   const [events, setEvents] = useState([]);
   const [filter, setFilter] = useState('all'); // all, upcoming, past
 
-  // Загрузка событий из localStorage при монтировании11
+  // Загрузка событий из localStorage при монтировании10
   useEffect(() => {
     const savedEvents = localStorage.getItem('events');
     if (savedEvents) {
